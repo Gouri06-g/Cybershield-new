@@ -3,7 +3,7 @@ import './style.css'
 
 document.querySelector('#app').innerHTML = `
   <h1>🛡️ CyberShield</h1>
-  <h2>Security Dashboard</h2>
+  <h2>CyberShield Security Dashboard</h2>
 
   <div class="card">
     <h3>System Status</h3>
